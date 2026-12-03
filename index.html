@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>NexaTech | Technology Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#071426;--panel:#0d2038;--panel2:#102945;--text:#edf5ff;--muted:#a5b7cc;--blue:#42a5ff;--cyan:#56e0d1;--line:rgba(173,205,239,.14)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 1.35rem "Space Grotesk";letter-spacing:.5px}.brand span{color:var(--blue)}
+    .links{display:flex;gap:26px;color:var(--muted);font-size:.94rem}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(110deg,var(--blue),#2876ed);color:white;padding:12px 19px;border-radius:10px;font-weight:700;border:0;cursor:pointer;font:700 .95rem "DM Sans"}
+    .btn:hover{filter:brightness(1.12)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:8px;font-size:1.2rem}
+    .hero{padding:104px 0 90px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 25%,rgba(42,139,236,.2),transparent 42%),linear-gradient(140deg,#071426,#0b2340)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}.eyebrow{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.15}h1{font-size:clamp(2.7rem,6vw,4.8rem);margin:16px 0 20px;letter-spacing:-2px}h1 span{color:var(--blue)}.lead{color:var(--muted);font-size:1.1rem;max-width:570px}
+    .hero-actions{display:flex;gap:14px;align-items:center;margin-top:30px;flex-wrap:wrap}.outline{border:1px solid var(--line);padding:11px 18px;border-radius:10px;color:var(--text);font-weight:700}
+    .visual{min-height:330px;border:1px solid rgba(108,180,255,.25);border-radius:24px;background:linear-gradient(145deg,rgba(48,132,218,.2),rgba(15,39,67,.9));display:grid;place-items:center;position:relative;box-shadow:0 25px 80px rgba(0,0,0,.25)}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid rgba(86,224,209,.3);border-radius:50%;width:230px;height:230px}.visual:after{width:285px;height:285px;border-color:rgba(66,165,255,.2)}
+    .chip{position:relative;z-index:1;width:150px;height:150px;border-radius:35px;display:grid;place-items:center;background:linear-gradient(145deg,#43b4ff,#2466d5);font-size:4rem;box-shadow:0 15px 55px rgba(45,142,244,.4)}
+    .stat-row{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}.stat strong{display:block;font:700 1.5rem "Space Grotesk"}.stat small{color:var(--muted)}
+    section{padding:84px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);margin:10px 0}.section-head p{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{padding:30px;border:1px solid var(--line);border-radius:20px;background:var(--panel)}
+    .about-panel .big{font:700 3.5rem "Space Grotesk";color:var(--blue)}.about-panel p,.about-copy p{color:var(--muted)}.about-copy h2{font-size:2.5rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;border:1px solid var(--line);background:var(--panel);border-radius:16px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:rgba(66,165,255,.5)}
+    .ico{width:48px;height:48px;border-radius:13px;background:rgba(66,165,255,.14);display:grid;place-items:center;font-size:1.4rem;margin-bottom:20px}.card h3{margin:0 0 10px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .project{padding:0;overflow:hidden}.project-top{height:150px;background:linear-gradient(135deg,#164b7c,#10233e);display:grid;place-items:center;font-size:3.2rem}.project-body{padding:22px}.project-body p{margin:8px 0 0}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px}.contact-info,.contact-form{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}.contact-info p{color:var(--muted)}.contact-item{padding:13px 0;border-bottom:1px solid var(--line)}.contact-item:last-child{border:0}
+    label{display:block;font-weight:600;margin:12px 0 6px}input,textarea{width:100%;padding:13px 14px;border-radius:9px;border:1px solid var(--line);background:#08182b;color:var(--text);font:inherit}textarea{min-height:120px;resize:vertical}input:focus,textarea:focus{outline:2px solid var(--blue)}
+    #status{color:var(--cyan);min-height:25px;margin:12px 0 0;font-size:.92rem}.loading{color:var(--muted);grid-column:1/-1;text-align:center;padding:25px}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:260px}.cards{grid-template-columns:repeat(2,1fr)}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#091a2d;padding:20px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.links.show{display:flex}.menu{display:block}.nav-cta{display:none}}
+    @media(max-width:540px){.cards{grid-template-columns:1fr}.hero{padding:76px 0 65px}section{padding:65px 0}.wrap{width:min(100% - 30px,1120px)}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">NEXA<span>TECH</span></a>
+      <div class="links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+      <a class="btn nav-cta" href="#contact">Hubungi Kami</a>
+      <button class="menu" id="menuBtn" aria-label="Buka menu">☰</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Technology • Network • Digital</div>
+        <h1>Membangun Masa Depan dengan <span>Teknologi.</span></h1>
+        <p class="lead">NexaTech hadir membantu bisnis berkembang melalui solusi jaringan komputer, pengembangan website, dan dukungan teknologi yang andal.</p>
+        <div class="hero-actions"><a class="btn" href="#services">Lihat Layanan</a><a class="outline" href="#about">Kenali Kami →</a></div>
+        <div class="stat-row"><div class="stat"><strong>Digital</strong><small>Solusi modern</small></div><div class="stat"><strong>Terpercaya</strong><small>Fokus pada kualitas</small></div><div class="stat"><strong>Inovatif</strong><small>Terus berkembang</small></div></div>
+      </div>
+      <div class="visual"><div class="chip">⌘</div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-panel"><div class="eyebrow">Tentang NexaTech</div><div class="big">01 / 03</div><h3>Teknologi yang mempermudah pekerjaan.</h3><p>Kami menggabungkan kreativitas dan keahlian teknis untuk menghadirkan layanan digital yang efektif.</p></div>
+      <div class="about-copy"><div class="eyebrow">About Us</div><h2>Mitra teknologi untuk langkah yang lebih maju.</h2><p>NexaTech adalah perusahaan teknologi fiktif yang bergerak di bidang solusi IT dan jaringan komputer. Kami berkomitmen membantu pelanggan menggunakan teknologi secara lebih mudah, aman, dan efisien.</p><p>Dengan semangat inovasi dan pelayanan, kami terus belajar serta mengembangkan solusi sesuai kebutuhan pelanggan.</p><a class="btn" href="#contact">Diskusikan Kebutuhanmu</a></div>
+    </div>
+  </section>
+
+  <section id="services" style="background:#091a2d">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What We Do</div><h2>Layanan Kami</h2><p>Solusi teknologi untuk mendukung aktivitas dan perkembangan bisnis.</p></div>
+      <div class="cards" id="serviceList"><div class="loading">Memuat layanan dari Supabase...</div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our Work</div><h2>Proyek Pilihan</h2><p>Contoh pekerjaan dan solusi yang dikembangkan oleh NexaTech.</p></div>
+      <div class="cards" id="projectList"><div class="loading">Memuat proyek dari Supabase...</div></div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#091a2d">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get In Touch</div><h2>Mari Terhubung</h2><p>Punya pertanyaan atau ingin bekerja sama? Kirim pesan kepada kami.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info"><h3>Informasi Kontak</h3><p>Silakan hubungi NexaTech melalui informasi berikut. Data ini merupakan contoh dan bisa diganti.</p><div class="contact-item">✉️ <strong>Email</strong><br>hello@nexatech.example</div><div class="contact-item">📍 <strong>Lokasi</strong><br>Bandung, Jawa Barat</div><div class="contact-item">🕘 <strong>Jam Operasional</strong><br>Senin – Jumat, 08.00 – 17.00</div></div>
+        <form class="contact-form" id="contactForm">
+          <h3>Kirim Pesan</h3>
+          <label for="nama">Nama</label><input id="nama" name="nama" required maxlength="80" placeholder="Nama kamu">
+          <label for="email">Email</label><input id="email" name="email" type="email" required maxlength="120" placeholder="nama@email.com">
+          <label for="pesan">Pesan</label><textarea id="pesan" name="pesan" required maxlength="1000" placeholder="Tulis pesan kamu..."></textarea>
+          <button class="btn" type="submit" style="margin-top:16px">Kirim Pesan</button><p id="status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>NEXATECH</strong> · Technology Solutions</div><div>© <span id="year"></span> NexaTech. Website contoh pembelajaran.</div></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  // GANTI dua nilai ini dengan Project URL dan anon/public key milikmu.
+  const SUPABASE_URL = "MASUKKAN_PROJECT_URL";
+  const SUPABASE_ANON_KEY = "MASUKKAN_ANON_KEY";
+  const siap = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("MASUKKAN") && !SUPABASE_ANON_KEY.includes("MASUKKAN");
+  const db = siap ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+
+  const layananContoh = [
+    {ikon:"🌐",nama:"Instalasi Jaringan",deskripsi:"Perencanaan dan pemasangan jaringan LAN/Wi-Fi untuk kebutuhan kantor maupun usaha."},
+    {ikon:"💻",nama:"Pembuatan Website",deskripsi:"Pembuatan website profil perusahaan dan halaman informasi yang responsif."},
+    {ikon:"🛠️",nama:"IT Support",deskripsi:"Bantuan perawatan komputer, pengecekan perangkat, dan pemecahan masalah IT."}
+  ];
+  const proyekContoh = [
+    {ikon:"🏢",nama:"Jaringan Kantor",deskripsi:"Contoh perancangan jaringan lokal untuk mendukung aktivitas kerja."},
+    {ikon:"🖥️",nama:"Website Company Profile",deskripsi:"Contoh website profil usaha dengan tampilan responsif dan informatif."},
+    {ikon:"📡",nama:"Infrastruktur Wi-Fi",deskripsi:"Contoh penataan akses jaringan nirkabel untuk area kerja."}
+  ];
+
+  function aman(teks){return String(teks ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+  function tampilkanLayanan(data){document.getElementById("serviceList").innerHTML=data.length?data.map(x=>`<article class="card"><div class="ico">${aman(x.ikon||"⚙️")}</div><h3>${aman(x.nama)}</h3><p>${aman(x.deskripsi)}</p></article>`).join(""):'<p class="loading">Belum ada data layanan.</p>';}
+  function tampilkanProyek(data){document.getElementById("projectList").innerHTML=data.length?data.map(x=>`<article class="card project"><div class="project-top">${aman(x.ikon||"💡")}</div><div class="project-body"><h3>${aman(x.nama)}</h3><p>${aman(x.deskripsi)}</p></div></article>`).join(""):'<p class="loading">Belum ada data proyek.</p>';}
+
+  async function muatKonten(){
+    if(!db){tampilkanLayanan(layananContoh);tampilkanProyek(proyekContoh);return;}
+    const [layanan,proyek]=await Promise.all([
+      db.from("layanan").select("ikon,nama,deskripsi").order("id"),
+      db.from("proyek").select("ikon,nama,deskripsi").order("id")
+    ]);
+    tampilkanLayanan(layanan.error?layananContoh:(layanan.data||[]));
+    tampilkanProyek(proyek.error?proyekContoh:(proyek.data||[]));
+    if(layanan.error)console.error("Gagal memuat layanan:",layanan.error);
+    if(proyek.error)console.error("Gagal memuat proyek:",proyek.error);
+  }
+
+  document.getElementById("contactForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    const status=document.getElementById("status");
+    if(!db){status.textContent="Hubungkan Supabase terlebih dahulu sebelum mengirim pesan.";return;}
+    const form=e.currentTarget;
+    const data={nama:form.nama.value.trim(),email:form.email.value.trim(),pesan:form.pesan.value.trim()};
+    if(!data.nama||!data.email||!data.pesan){status.textContent="Lengkapi semua kolom.";return;}
+    status.textContent="Mengirim pesan...";
+    const {error}=await db.from("pesan_kontak").insert(data);
+    if(error){console.error(error);status.textContent="Pesan gagal dikirim. Periksa tabel dan policy Supabase.";}
+    else{status.textContent="Pesan berhasil dikirim. Terima kasih!";form.reset();}
+  });
+
+  document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("show"));
+  document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("show")));
+  document.getElementById("year").textContent=new Date().getFullYear();
+  muatKonten();
+</script>
+</body>
+</html>
